@@ -38,6 +38,12 @@ spec:
             secretKeyRef:
               name: app-secret
               key: SECRET_KEY
+        volumeMounts:
+          - name: config-volume
+            mountPath: /etc/config
+          - name: secret-volume
+            mountPath: /etc/secret
+            readOnly: true
         ports:
         - containerPort: 8080
         livenessProbe:

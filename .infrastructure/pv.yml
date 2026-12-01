@@ -5,9 +5,10 @@ metadata:
 spec:
   capacity:
     storage: 1Gi
-  accessMode: ['ReadWriteMany']
+  accessModes:
+    - ReadWriteMan
   persistentVolumeReclaimPolicy: Delete
   storageClassName: standard
   hostPath:
-    path: /data/demo
+    path: /app/data
     type: DirectoryOrCreate

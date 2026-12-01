@@ -4,7 +4,7 @@ metadata:
   name: test-pvc
 spec:
   volumeName: test-pv
-  accessMode:
+  accessModes:
     - ReadWriteMany
   storageClassName: standard
   resources:
